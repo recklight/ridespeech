@@ -1,0 +1,49 @@
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+defaults:
+  run:
+    shell: bash  # PowerShell on Windows only fails a step for its last line
+
+env:
+  PYTHONUTF8: "1"  # the Windows runner prints in cp1252 otherwise
+
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13"]
+        system: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.system }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      # The torch on PyPI brings several GB of CUDA to Linux.
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+      - run: python -m ridespeech.judging.report
+
+  lowest-versions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.10"
+      - run: pip install "torch==2.1.*" --index-url https://download.pytorch.org/whl/cpu
+      - run: >-
+          pip install "numpy==1.24.*" "scipy==1.10.*" "pandas==2.0.*" "soundfile==0.12.*"
+          "einops==0.7.*" "pesq==0.0.4" "pystoi==0.4.*" "pytest==8.0.*"
+      - run: pip install -e . --no-deps
+      - run: pytest -q

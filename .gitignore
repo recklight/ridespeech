@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# weights by other people, see docs/data.md
+weights/published/
+# audio, and models from "ridespeech adapt"
+*.wav
+*.flac
+*.pt
+!weights/tuned-*.pt

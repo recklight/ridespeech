@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: ridespeech
+message: Please cite this if you use the scores, the models or the code.
+type: software
+authors:
+  - given-names: Fu-Kai
+    family-names: Chuang
+    orcid: https://orcid.org/0009-0009-2123-8230
+abstract: >-
+  Small causal speech enhancers in the wind noise inside a motorcycle helmet at 40, 60 and
+  80 km/h. Eight existing enhancers and five kinds of fine-tuned GTCRN are scored on VoiceBank
+  speech mixed with six in-helmet recordings. Fine-tuning on in-helmet noise instead of public
+  wind recordings was to improve both PESQ and ESTOI by a margin fixed before the fine-tuning.
+  Only the PESQ margin was met. Contains the 32 models, all scores, and commands to enhance a
+  recording, compare enhancers on other noise and fine-tune on it.
+license: MIT
+version: 0.1.0
+date-released: 2026-12-26
+repository-code: https://github.com/recklight/ridespeech
+keywords: [speech enhancement, wind noise, motorcycle helmet, fine-tuning]

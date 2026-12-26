@@ -1,0 +1,14 @@
+system,parameters,counted_in
+gtcrn-dns3,48245,the loaded model
+gtcrn-vctk,48245,the loaded model
+tuned-helmet,48245,the loaded model
+tuned-public-wind,48245,the loaded model
+tuned-helmet-with-speed,54581,the loaded model
+tuned-helmet-per-speed,48245,the loaded model
+tuned-generated-wind,48245,the loaded model
+deepfilternet3,2135484,the model as loaded by the authors' package
+dtln,987778,float tensors in the two ONNX files
+rnnoise,2888225,"float weights, biases and diagonals in the source file of the model"
+spectral-subtraction,0,nothing trained
+wiener,0,nothing trained
+mmse-lsa,0,nothing trained

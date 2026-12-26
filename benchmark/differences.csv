@@ -1,0 +1,245 @@
+system,minus,metric,level,speed,split,speaker,utterances,difference,low,high,status
+tuned-helmet,tuned-public-wind,pesq,10dB,40,both,both,824,0.21230927869243477,0.20364687482541016,0.22144802420413853,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB,60,both,both,824,0.1600831151008606,0.14825545904202736,0.1722597612550727,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB,80,both,both,824,0.08197897286862599,0.07578487175305101,0.08796296186335457,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB,all,both,both,824,0.1514571222206409,0.14615753616531596,0.15693374994855241,tested
+tuned-helmet,tuned-public-wind,estoi,10dB,40,both,both,824,0.009603469609792414,0.00867345028393271,0.010513988067864402,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB,60,both,both,824,0.021049780806186247,0.019732421834051696,0.022325923436414586,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB,80,both,both,824,0.022185866239200713,0.02050417986317549,0.023908884874524368,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB,all,both,both,824,0.017613038885059717,0.016823829577220627,0.018392669955102126,tested
+tuned-helmet,tuned-public-wind,stoi,10dB,40,both,both,824,0.008806655442288092,0.007865670985399614,0.009737056308545117,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB,60,both,both,824,0.01582654809298134,0.014676688307937608,0.01699386225747234,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB,80,both,both,824,0.014870355670432156,0.013491297585030773,0.01622556707462847,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB,all,both,both,824,0.013167853068567048,0.01248099633378561,0.013838228843213073,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB,40,both,both,824,0.1904939156887817,0.15759423559608732,0.21950221025539224,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB,60,both,both,824,0.3103073214227958,0.29217929851775737,0.3276787909712026,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB,80,both,both,824,0.34400419291583617,0.316419439099878,0.3729688684686448,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB,all,both,both,824,0.2816018100091373,0.26598157064906414,0.29605805984903455,planned estimate
+tuned-helmet,gtcrn-dns3,pesq,10dB,40,both,both,824,0.2015019555404347,0.19132890438830574,0.21097245863779596,planned estimate
+tuned-helmet,gtcrn-dns3,pesq,10dB,60,both,both,824,0.1359834445333017,0.12572061033205198,0.1460082849899335,planned estimate
+tuned-helmet,gtcrn-dns3,pesq,10dB,80,both,both,824,0.08141691789850825,0.07327123128226871,0.08946935883718476,planned estimate
+tuned-helmet,gtcrn-dns3,pesq,10dB,all,both,both,824,0.13963410599074844,0.13422151169167834,0.14507062060395884,planned estimate
+tuned-helmet,gtcrn-dns3,estoi,10dB,40,both,both,824,0.020911500501147984,0.020163582583870007,0.02173764327657683,planned estimate
+tuned-helmet,gtcrn-dns3,estoi,10dB,60,both,both,824,0.02485971690856159,0.02400790063144526,0.025708756663630136,planned estimate
+tuned-helmet,gtcrn-dns3,estoi,10dB,80,both,both,824,0.027003853775521947,0.026274314667053537,0.02773183059898149,planned estimate
+tuned-helmet,gtcrn-dns3,estoi,10dB,all,both,both,824,0.02425835706174384,0.02380515303488619,0.02471920344216128,planned estimate
+tuned-helmet,gtcrn-dns3,stoi,10dB,40,both,both,824,0.02208917623636386,0.020896073644904815,0.023285731720420907,planned estimate
+tuned-helmet,gtcrn-dns3,stoi,10dB,60,both,both,824,0.023092843964732213,0.022319592121894747,0.023895260149333537,planned estimate
+tuned-helmet,gtcrn-dns3,stoi,10dB,80,both,both,824,0.023536795968154167,0.02240057945861858,0.024616175132091467,planned estimate
+tuned-helmet,gtcrn-dns3,stoi,10dB,all,both,both,824,0.0229062720564166,0.02229889373713911,0.023514554438560962,planned estimate
+tuned-helmet,gtcrn-dns3,si_sdr_db,10dB,40,both,both,824,0.7647382336383455,0.7239071595469684,0.8000541614359005,planned estimate
+tuned-helmet,gtcrn-dns3,si_sdr_db,10dB,60,both,both,824,0.5234703098136606,0.5082160695821208,0.5395112921449893,planned estimate
+tuned-helmet,gtcrn-dns3,si_sdr_db,10dB,80,both,both,824,0.44595748451036243,0.428586349111869,0.46395546655355335,planned estimate
+tuned-helmet,gtcrn-dns3,si_sdr_db,10dB,all,both,both,824,0.5780553426541228,0.5624066760347769,0.5924321663248541,planned estimate
+tuned-public-wind,gtcrn-dns3,pesq,10dB,40,both,both,824,-0.010807323152000059,-0.018573750575296987,-0.002699360000141871,planned estimate
+tuned-public-wind,gtcrn-dns3,pesq,10dB,60,both,both,824,-0.024099670567558906,-0.03177081722716481,-0.0160262219717812,planned estimate
+tuned-public-wind,gtcrn-dns3,pesq,10dB,80,both,both,824,-0.0005620549701177424,-0.008153307068576348,0.007390088579534487,planned estimate
+tuned-public-wind,gtcrn-dns3,pesq,10dB,all,both,both,824,-0.011823016229892458,-0.016248850079692984,-0.00721682117496354,planned estimate
+tuned-public-wind,gtcrn-dns3,estoi,10dB,40,both,both,824,0.01130803089135557,0.01030040682858461,0.012298241820244239,planned estimate
+tuned-public-wind,gtcrn-dns3,estoi,10dB,60,both,both,824,0.003809936102375344,0.0025157731094398506,0.005129322491876248,planned estimate
+tuned-public-wind,gtcrn-dns3,estoi,10dB,80,both,both,824,0.004817987536321233,0.0029414161603355028,0.00663021882632529,planned estimate
+tuned-public-wind,gtcrn-dns3,estoi,10dB,all,both,both,824,0.006645318176684123,0.0058188078797436595,0.007484486880973096,planned estimate
+tuned-public-wind,gtcrn-dns3,stoi,10dB,40,both,both,824,0.01328252079407577,0.01245001719358019,0.014096032715311846,planned estimate
+tuned-public-wind,gtcrn-dns3,stoi,10dB,60,both,both,824,0.007266295871750872,0.006304214398325608,0.008243435590587123,planned estimate
+tuned-public-wind,gtcrn-dns3,stoi,10dB,80,both,both,824,0.008666440297722011,0.007257454343946745,0.010096482074618393,planned estimate
+tuned-public-wind,gtcrn-dns3,stoi,10dB,all,both,both,824,0.00973841898784955,0.009094229259307796,0.010375366306250435,planned estimate
+tuned-public-wind,gtcrn-dns3,si_sdr_db,10dB,40,both,both,824,0.5742443179495638,0.5479200657508848,0.6023442767400022,planned estimate
+tuned-public-wind,gtcrn-dns3,si_sdr_db,10dB,60,both,both,824,0.21316298839086478,0.18740245207981127,0.23856782620261577,planned estimate
+tuned-public-wind,gtcrn-dns3,si_sdr_db,10dB,80,both,both,824,0.10195329159452626,0.0739625121564973,0.1297191531228065,planned estimate
+tuned-public-wind,gtcrn-dns3,si_sdr_db,10dB,all,both,both,824,0.29645353264498553,0.280532960122967,0.3123864028133904,planned estimate
+tuned-helmet-with-speed,tuned-helmet,pesq,10dB,40,both,both,824,-0.0016217067910049288,-0.006495300258094416,0.0031085435288026983,planned estimate
+tuned-helmet-with-speed,tuned-helmet,pesq,10dB,60,both,both,824,0.007938472463667967,0.004381397944217535,0.011721021475195326,planned estimate
+tuned-helmet-with-speed,tuned-helmet,pesq,10dB,80,both,both,824,0.00013392398127853866,-0.00659744523643036,0.0056312997300213994,planned estimate
+tuned-helmet-with-speed,tuned-helmet,pesq,10dB,all,both,both,824,0.0021502298846471923,-0.0008229978278609383,0.004940277567101075,planned estimate
+tuned-helmet-with-speed,tuned-helmet,estoi,10dB,40,both,both,824,0.002534480586562582,0.0020402952078601546,0.003015402100322487,planned estimate
+tuned-helmet-with-speed,tuned-helmet,estoi,10dB,60,both,both,824,0.00011561672376902976,-0.00030484802452106495,0.0005347208971606758,planned estimate
+tuned-helmet-with-speed,tuned-helmet,estoi,10dB,80,both,both,824,0.002700306640939454,0.002030741107760864,0.0033291003379455507,planned estimate
+tuned-helmet-with-speed,tuned-helmet,estoi,10dB,all,both,both,824,0.0017834679837570588,0.0014727166085248822,0.0020866028716679252,planned estimate
+tuned-helmet-with-speed,tuned-helmet,stoi,10dB,40,both,both,824,0.0007572347823043835,0.000491751848755681,0.0010111451555861821,planned estimate
+tuned-helmet-with-speed,tuned-helmet,stoi,10dB,60,both,both,824,0.0005599118304426831,0.00023257303220112214,0.0008704537593646253,planned estimate
+tuned-helmet-with-speed,tuned-helmet,stoi,10dB,80,both,both,824,0.0006782667862876846,0.00020144557020771727,0.0011416544256439784,planned estimate
+tuned-helmet-with-speed,tuned-helmet,stoi,10dB,all,both,both,824,0.0006651377996783614,0.00045572381663175067,0.0008681805431233036,planned estimate
+tuned-helmet-with-speed,tuned-helmet,si_sdr_db,10dB,40,both,both,824,0.007373999385503538,-0.006795517183951949,0.016719354363979644,planned estimate
+tuned-helmet-with-speed,tuned-helmet,si_sdr_db,10dB,60,both,both,824,0.00482840700095899,-0.0007759918220845647,0.010601723444365826,planned estimate
+tuned-helmet-with-speed,tuned-helmet,si_sdr_db,10dB,80,both,both,824,0.04158559816366747,0.029482040557539335,0.05196184481933415,planned estimate
+tuned-helmet-with-speed,tuned-helmet,si_sdr_db,10dB,all,both,both,824,0.017929334850043332,0.011677719125628538,0.023230020139211625,planned estimate
+tuned-helmet-per-speed,tuned-helmet,pesq,10dB,40,both,both,824,-0.07512042284445819,-0.08048500563670173,-0.06951021275814617,planned estimate
+tuned-helmet-per-speed,tuned-helmet,pesq,10dB,60,both,both,824,-0.09176074796654632,-0.10136228754746393,-0.08293183162583269,planned estimate
+tuned-helmet-per-speed,tuned-helmet,pesq,10dB,80,both,both,824,-0.06101736660238988,-0.06883623450820335,-0.05407137848565567,planned estimate
+tuned-helmet-per-speed,tuned-helmet,pesq,10dB,all,both,both,824,-0.07596617913779813,-0.08043962677381926,-0.07180165943704081,planned estimate
+tuned-helmet-per-speed,tuned-helmet,estoi,10dB,40,both,both,824,-0.002118893235313002,-0.0024817890146534988,-0.0017523300913529162,planned estimate
+tuned-helmet-per-speed,tuned-helmet,estoi,10dB,60,both,both,824,-0.006676381659670549,-0.00708754512683161,-0.006291096087508716,planned estimate
+tuned-helmet-per-speed,tuned-helmet,estoi,10dB,80,both,both,824,-0.0035384067290887833,-0.004330827846770247,-0.0028138143475722912,planned estimate
+tuned-helmet-per-speed,tuned-helmet,estoi,10dB,all,both,both,824,-0.0041112272080240375,-0.004431589788281007,-0.0038037644775994863,planned estimate
+tuned-helmet-per-speed,tuned-helmet,stoi,10dB,40,both,both,824,-0.000991150207162006,-0.001336853296664564,-0.0006790913296546742,planned estimate
+tuned-helmet-per-speed,tuned-helmet,stoi,10dB,60,both,both,824,-0.0039241116733610415,-0.004338468580704941,-0.003542396255649405,planned estimate
+tuned-helmet-per-speed,tuned-helmet,stoi,10dB,80,both,both,824,-0.005421081796359362,-0.006028261539469448,-0.00488800512846258,planned estimate
+tuned-helmet-per-speed,tuned-helmet,stoi,10dB,all,both,both,824,-0.0034454478922940623,-0.0037096549209917422,-0.003199058371964614,planned estimate
+tuned-helmet-per-speed,tuned-helmet,si_sdr_db,10dB,40,both,both,824,-0.13010568174509274,-0.13788070736134056,-0.12253124572329598,planned estimate
+tuned-helmet-per-speed,tuned-helmet,si_sdr_db,10dB,60,both,both,824,-0.21842404769578927,-0.23064350452845908,-0.20577246157764226,planned estimate
+tuned-helmet-per-speed,tuned-helmet,si_sdr_db,10dB,80,both,both,824,-0.0732282473072221,-0.0820688197280719,-0.0645148907625122,planned estimate
+tuned-helmet-per-speed,tuned-helmet,si_sdr_db,10dB,all,both,both,824,-0.14058599224936863,-0.14613499077126346,-0.1349618895744542,planned estimate
+tuned-generated-wind,tuned-helmet,pesq,10dB,40,both,both,824,-0.7015584504358396,-0.717337465702362,-0.6846812155207264,exploratory
+tuned-generated-wind,tuned-helmet,pesq,10dB,60,both,both,824,-0.4962456567050184,-0.5183401703003923,-0.47306345106754993,exploratory
+tuned-generated-wind,tuned-helmet,pesq,10dB,80,both,both,824,-0.35153947769389937,-0.37419448059297017,-0.3280950285017735,exploratory
+tuned-generated-wind,tuned-helmet,pesq,10dB,all,both,both,824,-0.516447861611586,-0.5284950847688055,-0.5041308833063368,exploratory
+tuned-generated-wind,tuned-helmet,pesq,10dB,40+60,both,both,824,-0.5989020535704292,-0.6127272823627502,-0.5846674148942734,exploratory
+tuned-generated-wind,tuned-helmet,estoi,10dB,40,both,both,824,-0.055745396234577416,-0.05762177055792642,-0.05394024512331292,exploratory
+tuned-generated-wind,tuned-helmet,estoi,10dB,60,both,both,824,-0.056230382258194544,-0.05785862484186843,-0.05455615173670892,exploratory
+tuned-generated-wind,tuned-helmet,estoi,10dB,80,both,both,824,-0.05572672128588729,-0.059222150696434224,-0.05208514192095151,exploratory
+tuned-generated-wind,tuned-helmet,estoi,10dB,all,both,both,824,-0.05590083325955297,-0.05733748453909428,-0.05441953297791562,exploratory
+tuned-generated-wind,tuned-helmet,estoi,10dB,40+60,both,both,824,-0.05598788924638598,-0.057237880183152366,-0.054758607905512034,exploratory
+tuned-generated-wind,tuned-helmet,stoi,10dB,40,both,both,824,-0.036338288579508604,-0.038021399803805374,-0.03463504249792983,exploratory
+tuned-generated-wind,tuned-helmet,stoi,10dB,60,both,both,824,-0.032300000894530334,-0.03328757052645442,-0.03135029321779609,exploratory
+tuned-generated-wind,tuned-helmet,stoi,10dB,80,both,both,824,-0.03354251477538939,-0.03569715992571405,-0.0313142373617006,exploratory
+tuned-generated-wind,tuned-helmet,stoi,10dB,all,both,both,824,-0.034060268083142664,-0.035053046491840434,-0.03307119178996183,exploratory
+tuned-generated-wind,tuned-helmet,stoi,10dB,40+60,both,both,824,-0.03431914473701947,-0.03530327969433669,-0.03333964517761668,exploratory
+tuned-generated-wind,tuned-helmet,si_sdr_db,10dB,40,both,both,824,-2.2557039163889314,-2.3424880635635876,-2.1719968157896656,exploratory
+tuned-generated-wind,tuned-helmet,si_sdr_db,10dB,60,both,both,824,-1.9297784626135677,-1.9804576458224379,-1.8781011268136785,exploratory
+tuned-generated-wind,tuned-helmet,si_sdr_db,10dB,80,both,both,824,-1.8331471886829496,-1.9331647803493395,-1.73386352118197,exploratory
+tuned-generated-wind,tuned-helmet,si_sdr_db,10dB,all,both,both,824,-2.0062098558951487,-2.053214701817231,-1.9588064034711,exploratory
+tuned-generated-wind,tuned-helmet,si_sdr_db,10dB,40+60,both,both,824,-2.0927411895012504,-2.14354515997251,-2.043988774058423,exploratory
+tuned-generated-wind,tuned-public-wind,pesq,10dB,40,both,both,824,-0.4892491717434049,-0.5044717984510266,-0.4735429297397919,exploratory
+tuned-generated-wind,tuned-public-wind,pesq,10dB,60,both,both,824,-0.3361625416041578,-0.35103899892718476,-0.32086381974438444,exploratory
+tuned-generated-wind,tuned-public-wind,pesq,10dB,80,both,both,824,-0.2695605048252734,-0.29115594404428846,-0.2471699994732725,exploratory
+tuned-generated-wind,tuned-public-wind,pesq,10dB,all,both,both,824,-0.36499073939094506,-0.3752572615201262,-0.3543581584874367,exploratory
+tuned-generated-wind,tuned-public-wind,pesq,10dB,40+60,both,both,824,-0.41270585667378135,-0.42342431914659967,-0.4017408935430492,exploratory
+tuned-generated-wind,tuned-public-wind,estoi,10dB,40,both,both,824,-0.046141926624785,-0.04862906685202343,-0.04369517021694506,exploratory
+tuned-generated-wind,tuned-public-wind,estoi,10dB,60,both,both,824,-0.0351806014520083,-0.03710342437744761,-0.03318933761485788,exploratory
+tuned-generated-wind,tuned-public-wind,estoi,10dB,80,both,both,824,-0.03354085504668658,-0.03831104645633777,-0.02842906614335536,exploratory
+tuned-generated-wind,tuned-public-wind,estoi,10dB,all,both,both,824,-0.038287794374493256,-0.040223903316304876,-0.036265473006184115,exploratory
+tuned-generated-wind,tuned-public-wind,estoi,10dB,40+60,both,both,824,-0.04066126403839665,-0.04226887950726059,-0.03908026875075443,exploratory
+tuned-generated-wind,tuned-public-wind,stoi,10dB,40,both,both,824,-0.027531633137220513,-0.029179940266321074,-0.025844509928733973,exploratory
+tuned-generated-wind,tuned-public-wind,stoi,10dB,60,both,both,824,-0.016473452801548993,-0.017923036353224835,-0.015037272359880042,exploratory
+tuned-generated-wind,tuned-public-wind,stoi,10dB,80,both,both,824,-0.01867215910495723,-0.021527391797255317,-0.015795103743749893,exploratory
+tuned-generated-wind,tuned-public-wind,stoi,10dB,all,both,both,824,-0.020892415014575616,-0.022093378460090785,-0.01967227517780116,exploratory
+tuned-generated-wind,tuned-public-wind,stoi,10dB,40+60,both,both,824,-0.022002542969384753,-0.02309870103126225,-0.02087433864756513,exploratory
+tuned-generated-wind,tuned-public-wind,si_sdr_db,10dB,40,both,both,824,-2.0652100007001497,-2.1725491988101178,-1.9652871861484136,exploratory
+tuned-generated-wind,tuned-public-wind,si_sdr_db,10dB,60,both,both,824,-1.6194711411907718,-1.6789879548833255,-1.557139718614998,exploratory
+tuned-generated-wind,tuned-public-wind,si_sdr_db,10dB,80,both,both,824,-1.4891429957671134,-1.61110155704891,-1.3659647342761474,exploratory
+tuned-generated-wind,tuned-public-wind,si_sdr_db,10dB,all,both,both,824,-1.7246080458860114,-1.781476888511913,-1.667301537945809,exploratory
+tuned-generated-wind,tuned-public-wind,si_sdr_db,10dB,40+60,both,both,824,-1.8423405709454599,-1.9047008241483063,-1.784426273149106,exploratory
+tuned-helmet,deepfilternet3,pesq,10dB,40,both,both,824,0.03521879798578986,0.019507236257200456,0.05012143309356671,added later
+tuned-helmet,deepfilternet3,pesq,10dB,60,both,both,824,-0.03295321415350294,-0.045014061635998213,-0.02075890676937051,added later
+tuned-helmet,deepfilternet3,pesq,10dB,80,both,both,824,-0.10622437353755299,-0.11409551813623979,-0.09790892078281217,added later
+tuned-helmet,deepfilternet3,pesq,10dB,all,both,both,824,-0.03465292990175528,-0.04178211279011483,-0.02770996876136858,added later
+tuned-helmet,deepfilternet3,estoi,10dB,40,both,both,824,6.43119944574444e-05,-0.0013282156788611082,0.0014524821889984017,added later
+tuned-helmet,deepfilternet3,estoi,10dB,60,both,both,824,-0.009608937118170902,-0.011733139659986824,-0.007545166084259147,added later
+tuned-helmet,deepfilternet3,estoi,10dB,80,both,both,824,-0.030083326091199014,-0.03199958910210979,-0.02836800391167392,added later
+tuned-helmet,deepfilternet3,estoi,10dB,all,both,both,824,-0.013209317071637527,-0.01427537691130105,-0.012180434238403915,added later
+tuned-helmet,deepfilternet3,stoi,10dB,40,both,both,824,0.0141407930625852,0.012501864851421435,0.015858339241107987,added later
+tuned-helmet,deepfilternet3,stoi,10dB,60,both,both,824,0.004145012433821038,0.002415854180403185,0.005877389716828636,added later
+tuned-helmet,deepfilternet3,stoi,10dB,80,both,both,824,-0.007216973697781182,-0.009222888799475798,-0.005395749732651635,added later
+tuned-helmet,deepfilternet3,stoi,10dB,all,both,both,824,0.0036896105995414263,0.002633631283323426,0.004702538187922106,added later
+tuned-helmet,deepfilternet3,si_sdr_db,10dB,40,both,both,824,0.8351295183524385,0.7437364584901046,0.9181877557222226,added later
+tuned-helmet,deepfilternet3,si_sdr_db,10dB,60,both,both,824,-0.24962968143892006,-0.33344538490464287,-0.16239923751996194,added later
+tuned-helmet,deepfilternet3,si_sdr_db,10dB,80,both,both,824,-0.8333475775800245,-0.8885668366742369,-0.7787848193480532,added later
+tuned-helmet,deepfilternet3,si_sdr_db,10dB,all,both,both,824,-0.08261591355550202,-0.12851888730060387,-0.03789849477918025,added later
+tuned-helmet,tuned-public-wind,pesq,5dB,all,both,both,412,0.08227780284490649,0.0774874258232929,0.08713794610593324,planned estimate
+tuned-helmet,tuned-public-wind,pesq,15dB,all,both,both,412,0.20813184647048333,0.20109824809204155,0.2151851522946868,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB-rise1.5,all,both,both,412,0.1239190574377742,0.11722752110154201,0.13079423755919584,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB-rise2,all,both,both,412,0.10571025339273743,0.09992545947901867,0.11162051362152257,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB,all,both,p232,393,0.19540483281879983,0.1886569895596497,0.20226578393240766,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB,all,both,p257,431,0.11138415176802652,0.10519351781340293,0.11774991492242709,planned estimate
+tuned-helmet,tuned-public-wind,estoi,5dB,all,both,both,412,0.025968757663424547,0.02478327524516175,0.02713658924614092,planned estimate
+tuned-helmet,tuned-public-wind,estoi,15dB,all,both,both,412,0.00948196863285189,0.008667737174637832,0.010260222548592088,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB-rise1.5,all,both,both,412,0.02090516579248991,0.019913998638612533,0.021883185844420047,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB-rise2,all,both,both,412,0.02273379996337621,0.021672960894332217,0.023793320602839094,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB,all,both,p232,393,0.019969187551805545,0.018977738961901216,0.020984911496478714,planned estimate
+tuned-helmet,tuned-public-wind,estoi,10dB,all,both,p257,431,0.015464624903549495,0.014538634384694266,0.01637436025357241,planned estimate
+tuned-helmet,tuned-public-wind,stoi,5dB,all,both,both,412,0.02201044849518241,0.02087229042380058,0.023131945163157374,planned estimate
+tuned-helmet,tuned-public-wind,stoi,15dB,all,both,both,412,0.007662761367068227,0.0069182865428136925,0.0083683285352765,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB-rise1.5,all,both,both,412,0.0172133923435962,0.016196842991413683,0.018173707491146593,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB-rise2,all,both,both,412,0.020749797186646934,0.019649196531923138,0.021800598507098735,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB,all,both,p232,393,0.013965565760350573,0.013116077787936534,0.01482064086549941,planned estimate
+tuned-helmet,tuned-public-wind,stoi,10dB,all,both,p257,431,0.012440472354249388,0.011531197588798215,0.01336342118908094,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,5dB,all,both,both,412,0.3859009410987664,0.36414107807827717,0.4059070794727184,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,15dB,all,both,both,412,0.2914190539242245,0.27717006074792955,0.3053091811555655,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB-rise1.5,all,both,both,412,0.3333540196507041,0.3161791795352535,0.3496688735944085,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB-rise2,all,both,both,412,0.4068041703397274,0.3809776692062371,0.43190617980925783,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB,all,both,p232,393,0.20533807029324436,0.18654771424781483,0.2240007165919274,planned estimate
+tuned-helmet,tuned-public-wind,si_sdr_db,10dB,all,both,p257,431,0.3511416005157404,0.33491889997459356,0.36629603383715637,planned estimate
+tuned-helmet,tuned-public-wind,pesq,10dB,40,1,both,824,0.23229725302037285,0.22166770199055433,0.24450013791850694,added later
+tuned-helmet,tuned-public-wind,estoi,10dB,40,1,both,824,0.012504536759169849,0.011532780476087592,0.013510133557250906,added later
+tuned-helmet,tuned-public-wind,pesq,10dB,60,1,both,824,0.18076324872793115,0.15939810796433454,0.20190077912677298,added later
+tuned-helmet,tuned-public-wind,estoi,10dB,60,1,both,824,0.02278619175758667,0.020921757483659688,0.024482823095164672,added later
+tuned-helmet,tuned-public-wind,pesq,10dB,80,1,both,824,0.08607220114434777,0.07661877840365922,0.09537657824860361,added later
+tuned-helmet,tuned-public-wind,estoi,10dB,80,1,both,824,0.023441155751826037,0.0210188342876975,0.026012744141354478,added later
+tuned-helmet,tuned-public-wind,pesq,10dB,40,2,both,824,0.19232130436449735,0.1793913383514089,0.2061883398059166,added later
+tuned-helmet,tuned-public-wind,estoi,10dB,40,2,both,824,0.006702402460415202,0.005132237920514984,0.008229738106705973,added later
+tuned-helmet,tuned-public-wind,pesq,10dB,60,2,both,824,0.13940298147379004,0.12837899785240744,0.15067636785630753,added later
+tuned-helmet,tuned-public-wind,estoi,10dB,60,2,both,824,0.019313369854785822,0.017462358563698197,0.02119747994922188,added later
+tuned-helmet,tuned-public-wind,pesq,10dB,80,2,both,824,0.07788574459290465,0.07015128635567432,0.08555982585460065,added later
+tuned-helmet,tuned-public-wind,estoi,10dB,80,2,both,824,0.0209305767265755,0.018681983907779216,0.023277281215844194,added later
+tuned-helmet,gtcrn-dns3,pesq,10dB,40,1,both,824,0.19559180027651601,0.182783961536061,0.20731637811660777,added later
+tuned-helmet,gtcrn-dns3,estoi,10dB,40,1,both,824,0.021426080583960783,0.02049520822326705,0.022339322986826494,added later
+tuned-helmet,gtcrn-dns3,pesq,10dB,60,1,both,824,0.1503597528803311,0.13544754287398955,0.16467888792854124,added later
+tuned-helmet,gtcrn-dns3,estoi,10dB,60,1,both,824,0.024420480954862045,0.02343204025095308,0.025494130494021938,added later
+tuned-helmet,gtcrn-dns3,pesq,10dB,80,1,both,824,0.08456437173977616,0.07448828198607158,0.09434668817664657,added later
+tuned-helmet,gtcrn-dns3,estoi,10dB,80,1,both,824,0.027287899268796156,0.026192448885418863,0.0283596161543106,added later
+tuned-helmet,gtcrn-dns3,pesq,10dB,40,2,both,824,0.20741211080435384,0.19186417465474598,0.22218164464469442,added later
+tuned-helmet,gtcrn-dns3,estoi,10dB,40,2,both,824,0.020396920418335185,0.019206711765757608,0.021772893457899213,added later
+tuned-helmet,gtcrn-dns3,pesq,10dB,60,2,both,824,0.1216071361862725,0.1076058695653544,0.1358303126812274,added later
+tuned-helmet,gtcrn-dns3,estoi,10dB,60,2,both,824,0.025298952862261137,0.023903949410378357,0.026606615883470467,added later
+tuned-helmet,gtcrn-dns3,pesq,10dB,80,2,both,824,0.07826946405724056,0.06589121355572089,0.0909408260283855,added later
+tuned-helmet,gtcrn-dns3,estoi,10dB,80,2,both,824,0.026719808282247737,0.025755971196193682,0.027707070017876898,added later
+tuned-public-wind,gtcrn-dns3,pesq,10dB,40,1,both,824,-0.03670545274385684,-0.0453565918755171,-0.02861231081155881,added later
+tuned-public-wind,gtcrn-dns3,estoi,10dB,40,1,both,824,0.008921543824790934,0.0075338553207765615,0.01017434853023089,added later
+tuned-public-wind,gtcrn-dns3,pesq,10dB,60,1,both,824,-0.03040349584760005,-0.04085401827685013,-0.018891614174944817,added later
+tuned-public-wind,gtcrn-dns3,estoi,10dB,60,1,both,824,0.0016342891972753737,-0.00033729859505362,0.0036369126069095204,added later
+tuned-public-wind,gtcrn-dns3,pesq,10dB,80,1,both,824,-0.0015078294045716145,-0.011708010792993977,0.010010993718473398,added later
+tuned-public-wind,gtcrn-dns3,estoi,10dB,80,1,both,824,0.003846743516970119,0.0012955450729624008,0.0063547249635018295,added later
+tuned-public-wind,gtcrn-dns3,pesq,10dB,40,2,both,824,0.015090806439856497,0.002191680220976877,0.02894596364138728,added later
+tuned-public-wind,gtcrn-dns3,estoi,10dB,40,2,both,824,0.013694517957919983,0.012178187336687445,0.015262729467172909,added later
+tuned-public-wind,gtcrn-dns3,pesq,10dB,60,2,both,824,-0.017795845287517542,-0.029654366967949923,-0.005781568157355899,added later
+tuned-public-wind,gtcrn-dns3,estoi,10dB,60,2,both,824,0.005985583007475315,0.004217259629590217,0.007671600685534172,added later
+tuned-public-wind,gtcrn-dns3,pesq,10dB,80,2,both,824,0.00038371946433590765,-0.010178343947750844,0.011605135997136265,added later
+tuned-public-wind,gtcrn-dns3,estoi,10dB,80,2,both,824,0.005789231555672236,0.003021443638757021,0.008333579774793947,added later
+tuned-helmet,deepfilternet3,pesq,10dB,40,both,p232,393,-0.0677693409369704,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,40,both,p257,431,0.12912677616825974,,,added later
+tuned-helmet,deepfilternet3,pesq,5dB,40,both,both,412,-0.04937022770106991,,,added later
+tuned-helmet,deepfilternet3,pesq,15dB,40,both,both,412,0.09382204528186744,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise1.5,40,both,both,412,0.036888712577064275,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise2,40,both,both,412,0.036888712577064275,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,60,both,p232,393,-0.11812829314095175,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,60,both,p257,431,0.044712229099553635,,,added later
+tuned-helmet,deepfilternet3,pesq,5dB,60,both,both,412,-0.07936934017633535,,,added later
+tuned-helmet,deepfilternet3,pesq,15dB,60,both,both,412,0.05084786788352513,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise1.5,60,both,both,412,-0.05835632222755849,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise2,60,both,both,412,-0.07675217603209727,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,80,both,p232,393,-0.1688792056911974,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,80,both,p257,431,-0.0490936333139278,,,added later
+tuned-helmet,deepfilternet3,pesq,5dB,80,both,both,412,-0.09374026949351677,,,added later
+tuned-helmet,deepfilternet3,pesq,15dB,80,both,both,412,-0.05490846975335817,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise1.5,80,both,both,412,-0.1030550695545851,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise2,80,both,both,412,-0.06885095996764101,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,all,both,p232,393,-0.11825894658970637,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB,all,both,p257,431,0.041581790651295414,,,added later
+tuned-helmet,deepfilternet3,pesq,5dB,all,both,both,412,-0.07415994579030727,,,added later
+tuned-helmet,deepfilternet3,pesq,15dB,all,both,both,412,0.0299204811373448,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise1.5,all,both,both,412,-0.04150755973502651,,,added later
+tuned-helmet,deepfilternet3,pesq,10dB-rise2,all,both,both,412,-0.03623814114089119,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,40,both,p232,393,-0.011492573296861375,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,40,both,p257,431,0.010602260763572069,,,added later
+tuned-helmet,deepfilternet3,estoi,5dB,40,both,both,412,-0.011025319404813216,,,added later
+tuned-helmet,deepfilternet3,estoi,15dB,40,both,both,412,0.010901349975596886,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise1.5,40,both,both,412,0.0005980591171490524,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise2,40,both,both,412,0.0005980591171490524,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,60,both,p232,393,-0.021927853068090086,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,60,both,p257,431,0.0016238563118020632,,,added later
+tuned-helmet,deepfilternet3,estoi,5dB,60,both,both,412,-0.020858293616457524,,,added later
+tuned-helmet,deepfilternet3,estoi,15dB,60,both,both,412,0.00285548482021325,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise1.5,60,both,both,412,-0.014445816717927107,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise2,60,both,both,412,-0.019312462080470327,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,80,both,p232,393,-0.039780321661330165,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,80,both,p257,431,-0.02124128604697262,,,added later
+tuned-helmet,deepfilternet3,estoi,5dB,80,both,both,412,-0.03914312186547875,,,added later
+tuned-helmet,deepfilternet3,estoi,15dB,80,both,both,412,-0.013279384368134473,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise1.5,80,both,both,412,-0.039550740942241425,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise2,80,both,both,412,-0.029036500938711463,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,all,both,p232,393,-0.02440024934209395,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB,all,both,p257,431,-0.003005056323866273,,,added later
+tuned-helmet,deepfilternet3,estoi,5dB,all,both,both,412,-0.0236755782955832,,,added later
+tuned-helmet,deepfilternet3,estoi,15dB,all,both,both,412,0.00015915014255851734,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise1.5,all,both,both,412,-0.0177994995143399,,,added later
+tuned-helmet,deepfilternet3,estoi,10dB-rise2,all,both,both,412,-0.01591696796734421,,,added later
